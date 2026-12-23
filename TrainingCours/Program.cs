@@ -1,13 +1,13 @@
 ﻿using TrainingCours;
 
-BankAccount firstAccount = new BankAccount();
+var firstAccount = new BankAccount();
 firstAccount.Owner = "Олена";
 firstAccount.Number = "UA-001";
 firstAccount.Balance = 0;
 firstAccount.OperationsCount = 0;
 
 
-BankAccount secondAccount = new BankAccount();
+var secondAccount = new BankAccount();
 secondAccount.Owner = "Андрій";
 secondAccount.Number = "UA-002";
 secondAccount.Balance = 0;
@@ -32,6 +32,8 @@ secondAccount.IsEmpty();
 secondAccount.Withdraw(300);
 
 secondAccount.IsEmpty();
+
+
 
 
 
